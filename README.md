@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Merhaba, ben Berat Baylan!
 
-<!--
-**berat1834/berat1834** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Yazılım Mühendisliği öğrencisiyim.  
+🚀 Öğrendiklerimi projelerle pekiştiriyor ve toplulukla paylaşıyorum.  
+📌 İlgi alanlarım: Yapay Zeka, Mobil Uygulama Geliştirme, Veritabanı Sistemleri, ve Oyun Geliştirme.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Kullandığım Teknolojiler
+- 💻 Diller: Python, JAVA, Dart, Flutter, C#, SQL, HTML, CSS, JavaScript
+- 🗄️ Veritabanı: MySQL, SQL Server
+- ⚙️ Araçlar: Anroid Studio, Git, GitHub, VS Code, Visual Studio, Unity
+- 🌐 Diğer: ASP.NET, Canva, Figma
+
+---
+
+## 📌 Öne Çıkan Projeler
+🔹 [E-Ticaret Sipariş ve Envanter Yönetim Sistemi](link)  
+🔹 [Kredi Risk Analizi (ML Projesi)](link)  
+🔹 [2D Unity Platformer Oyunu](link)
+
+---
+
+## 🌍 Bana Ulaşın
+- 📸 Instagram: [@beratt.dev](https://instagram.com/beratt.dev)
+- 💼 LinkedIn: [linkedin.com/in/berat-baylan](#)
+- 🐙 GitHub: [github.com/berat1834](https://github.com/berat1834)
+
+---
+
+🚀 *Öğrenmeye ve üretmeye devam ediyorum!*  
+#CodeWithBerat
